@@ -5,19 +5,31 @@ app = Flask(__name__)
 
 
 def calculate_grade(score):
+    """Return grade based on marks from 0 to 100."""
     if not isinstance(score, (int, float)) or isinstance(score, bool):
         raise ValueError("Score must be a number")
+
     if score < 0 or score > 100:
         raise ValueError("Score must be between 0 and 100")
-    if score >= 90:
-        return "A"
-    if score >= 80:
+
+    if score >= 85:
+        return "A+"
+    elif score >= 80:
+        return "A-"
+    elif score >= 75:
+        return "B+"
+    elif score >= 70:
         return "B"
-    if score >= 70:
+    elif score >= 65:
+        return "C+"
+    elif score >= 60:
         return "C"
-    if score >= 60:
+    elif score >= 55:
+        return "D+"
+    elif score >= 50:
         return "D"
-    return "F"
+    else:
+        return "F"
 
 
 HTML = """
