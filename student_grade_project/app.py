@@ -13,7 +13,7 @@ def calculate_grade(score):
         raise ValueError("Score must be between 0 and 100")
 
     if score >= 85:
-        return "A+"
+        return "A"
     elif score >= 80:
         return "A-"
     elif score >= 75:
