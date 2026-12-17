@@ -85,7 +85,7 @@ footer { text-align: center; color: #64748b; margin: 30px; }
 </head>
 <body>
 <header>
-    <h1>Student Grade Register</h1>
+    <h1>Student Grade Registers</h1>
     <p>Smart Academic Performance Management</p>
 </header>
 <main>
