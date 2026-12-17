@@ -113,7 +113,7 @@ footer { text-align: center; color: #64748b; margin: 30px; }
         </div>
     </div>
 </main>
-<footer>Student Grade Calculator | Powered by Flask & Docker</footer>
+<footer>Student Grade Calculators | Powered by Flask & Docker</footer>
 
 <script>
 document.getElementById("gradeForm").addEventListener("submit", async function(e) {
