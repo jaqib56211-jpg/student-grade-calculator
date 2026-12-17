@@ -90,7 +90,7 @@ footer { text-align: center; color: #64748b; margin: 30px; }
 </header>
 <main>
     <div class="card">
-        <h2>Calculate Student Grade</h2>
+        <h2>Calculate Student GPA</h2>
         <p>Enter student details below to calculate academic performance.</p>
 
         <form id="gradeForm">
