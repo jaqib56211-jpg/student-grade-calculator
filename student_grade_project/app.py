@@ -91,7 +91,7 @@ footer { text-align: center; color: #64748b; margin: 30px; }
 <main>
     <div class="card">
         <h2>Calculate Student GPA</h2>
-        <p>Enter student details below to calculate academic performance.</p>
+        <p>Enter student details below to calculate academic performance. 2026</p>
 
         <form id="gradeForm">
             <label for="name">Student Name</label>
